@@ -32,39 +32,45 @@
 }
 
 :root {
-  /* Dark Mode (Default) */
-  --sidebar: #131313;
-  --main-bg: #21232a;
-  --chat-msg-1: #2e343d;
-  --chat-msg-2: #4f73ff;
-  --grey-bg: #a9aeba;
+  /* Main Theme */
+  --light-green-bg: #edfff4;
+  --dark-green-bg: #027764;
+  --input-bg: #d9d9d9;
+  --input-text: #686d7d;
+  --primary-dark: #25262a;
+  --folder-bg: #f7f9f8;
+
+  --sidebar: var(--folder-bg);
+  --main-bg: var(--light-green-bg);
+  --chat-msg-1: var(--input-bg);
+  --chat-msg-2: var(--dark-green-bg);
+  --grey-bg: var(--input-text);
 
   --success: #22c55e;
   --error: #ef4444;
   --warning: #f59e0b;
   --info: #3b82f6;
 
-  --text-primary: #ffffff;
-  --text-secondary: #9ca3af;
+  --text-primary: var(--primary-dark);
+  --text-secondary: var(--input-text);
 
-  --google-btn-bg: #ffffff;
-  --google-btn-text: #000000;
+  --google-btn-bg: var(--primary-dark);
+  --google-btn-text: var(--folder-bg);
 
-  /* Chat Specific - Dark */
-  --chat-bg: #1a1d21;
-  --bg-pattern-dot: #4b5563; /* Darker dot for dark mode */
+  --chat-bg: var(--light-green-bg);
+  --bg-pattern-dot: var(--dark-green-bg);
   --chat-bg-pattern-opacity: 0.1;
-  --chat-input-bg: #131313;
-  --chat-input-border: #2e343d;
-  --chat-bubble-text-receive: #ffffff;
-  --chat-bubble-time-receive: #9ca3af;
-  --chat-icon-color: #ffffff;
-  --chat-placeholder: #6b7280;
+  --chat-input-bg: var(--input-bg);
+  --chat-input-border: var(--input-text);
+  --chat-bubble-text-receive: var(--primary-dark);
+  --chat-bubble-time-receive: var(--input-text);
+  --chat-icon-color: var(--primary-dark);
+  --chat-placeholder: var(--input-text);
 
-  --border-subtle: #2e343d;
-  --bg-secondary: #1a1a1a;
-  --bg-tertiary: #131313;
-  --bg-hover: #2e343d50; /* 50% opacity hex */
+  --border-subtle: var(--input-bg);
+  --bg-secondary: var(--folder-bg);
+  --bg-tertiary: var(--light-green-bg);
+  --bg-hover: var(--folder-bg);
 
   /* Dimensions (1rem = 16px) */
   --radius-sm: 0.25rem; /* 4px */
@@ -82,44 +88,6 @@
   --size-avatar-md: 2.75rem; /* 44px */
   --size-avatar-lg: 3rem; /* 48px */
   --size-input-h: 2.75rem; /* 44px */
-
-  color-scheme: dark;
-}
-
-:root.light {
-  /* Light Mode */
-  --sidebar: #f0f2f5;
-  --main-bg: #ffffff;
-  --chat-msg-1: #e4e6eb;
-  --chat-msg-2: #4f73ff; /* Keep brand color */
-  --grey-bg: #d1d5db;
-
-  --success: #16a34a;
-  --error: #dc2626;
-  --warning: #d97706;
-  --info: #2563eb;
-
-  --text-primary: #1f2937;
-  --text-secondary: #4b5563;
-
-  --google-btn-bg: #353a4d;
-  --google-btn-text: #ffffff;
-
-  /* Chat Specific - Light */
-  --chat-bg: #f9fafb;
-  --bg-pattern-dot: #9ca3af; /* Lighter dot for light mode */
-  --chat-bg-pattern-opacity: 0.15;
-  --chat-input-bg: #ffffff;
-  --chat-input-border: #e5e7eb;
-  --chat-bubble-text-receive: #1f2937;
-  --chat-bubble-time-receive: #6b7280;
-  --chat-icon-color: #4b5563;
-  --chat-placeholder: #9ca3af;
-
-  --border-subtle: #e5e7eb;
-  --bg-secondary: #f3f4f6;
-  --bg-tertiary: #ffffff; /* often same as main-bg in light mode */
-  --bg-hover: #f3f4f6;
 
   color-scheme: light;
 }
